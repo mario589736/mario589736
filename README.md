@@ -8,14 +8,6 @@ Based in Vienna, Austria.
 
 ---
 
-### What I'm building
-
-**[Harriet](https://github.com/mario589736/harriet-assistant)** — Tax assistant for Austrian sole traders. Next.js, Supabase, Mindee OCR.
-
-**[Claude Code Standards](https://github.com/supermajo-com/claude-code-standards)** — Shared skills plugin for agentic coding workflows with Claude Code.
-
----
-
 ### How I work
 
 - Short-tenure operator: build, fix, enable, hand over
